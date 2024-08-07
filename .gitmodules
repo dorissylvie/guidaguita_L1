@@ -1,0 +1,3 @@
+[submodule "parc-ranomafana"]
+	path = parc-ranomafana
+	url = https://github.com/dorissylvie/parc-ranomafana.git

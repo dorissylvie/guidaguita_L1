@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/accueil.css">
+    <link rel="icon" href="img/logo.png">
+    <title>musique</title>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <img src="img/logo.png">
+            <h1><a href="accueil.html"> GuitaGuide</a></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="#inscr">Inscription</a></li>
+                <li><a href="#conn">Connexion</a></li>
+                <li><a href="#footer">A propos</a></li>
+                <li><a href="#footer">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+        <div class="contenu">
+            <div>
+                <p class="titre">GuitaGuide</p>
+                <p class="legende">Apprenez la guitare à votre façon</p>
+                <p class="citation"><i>"La musique mérite d'être la seconde langue obligatoire de toutes les écoles du monde" &nbsp;</i>Paul Carvel(Ecrivain)</p>
+                <a href="niveau.html"><button class="bouton">Commençons</button></a>
+            </div>
+        </div>
+        <div inscription></div>
+        <div id="inscr" class="inscription">
+            <div class="card">
+                <a href="">&#10006;</a>
+                <form>
+                    <legend><strong>Inscription :</strong></legend>
+                    <label for="name" class="in">Nom : </label>
+                    <input type="text" ><br><br>
+                    <label for="surname" class="in" >Prénom(s) :</label>
+                    <input type="text" ><br><br>
+                    <label for="age"  class="in">Date de naissance :</label>
+                    <input type="date" ><br><br>
+                    <label for="email" class="in">E-mail : </label>
+                    <input type="email"><br><br>
+                    <label for="mdp" class="in">Mot de passe : </label>
+                    <input type="password"><br><br>
+                    <label for="mdp" class="in">Veuillez confirmer : </label>
+                    <input type="password"><br><br>
+                    <button type="submit" id="envoyer"><i>Envoyer</i></button><br><br>
+                </form>
+            </div>
+        </div>
+        <div  id="conn"  class="connexion">
+                <div class="card">
+                <a href="">&#10006;</a>  
+                <form>
+                    <legend><strong>Connexion :</strong></legend><br><br>
+                    <label for="email" class="in">E-mail : </label>
+                    <input type="email"><br><br><br><br>
+                    <label for="mdp" class="in">Mot de passe : </label>
+                    <input type="password"><br><br>
+                    <label for="oublié" ><u>Mot de passe oublié ? </u></label><br><br><br><br>
+                    <button type="submit" id="envoyer"><i>Envoyer</i></button>
+                </form>
+            </div>
+        </div>
+    <footer id="footer">
+        <div id="propos">
+            <p style="text-decoration: underline; font-weight: bold;">A propos:</p>
+            <p> L’objectif de GuitaGuide est d’encourager les personnes souhaitant apprendre la guitare à faire leurs premiers pas dans les meilleures conditions. <br>
+                Nous sommes convaincus que l’apprentissage de la guitare est optimal lorsqu’on allie pratique concrète avec une approche ludique et plaisante. <br>
+                Nos compétences de formateur sont mises en application pour réduire à l’essentiel la contrainte technique, afin de recentrer la découverte de l’instrument sur le plaisir et la liberté du jeu. <br>
+            </p>
+            <div class="logo">
+                    <img src="img/logo.png">
+                    <h1> GuitaGuide</h1>
+            </div>
+            <p class="citation"><i>"La musique mérite d'être la seconde langue obligatoire de toutes les écoles du monde" &nbsp;</i>Paul Carvel(Ecrivain)</p>
+            <p>© Copyright March 2022-April 2022 - GuitaGuide</p>
+        </div >
+
+        <div id="contacts">
+            <p style="text-decoration: underline; font-weight: bold;">Contacts:</p>
+            <p style="font-weight: bold;">Au plaisir de vous rencontrer !</p>
+            <p>Participez à nos cours de guitare en groupe ou en vidéo, ou si vous avez des questions contactez-nous à : <br>
+            <p><img src="img/insta-icon.png" id="icon">
+                <img src="img/fb-icon.png" id="icon"> 
+                <img src="img/twitter-icon.png" id="icon"> 
+                <img src="img/whatsApp-icon.png" id="icon"> 
+                <img src="img/e-mail-icon.png" id="icon">  </p> 
+            
+            <form id="form">
+                <p style="text-decoration: underline;"> Remplissez ce formulaire pour nous contacter: <br>
+                <div class="cont">
+                    <label for="name" >Nom: </label><br>
+                    <input type="text"  ><br><br>   
+                    <label for="email" > E-mail: </label><br>
+                    <input type="email"><br><br>
+                    <label for="name" >Message: </label><br>
+                    <textarea name="" id="cont" cols="20" ></textarea>
+                    <div class="boutons">
+                          <button type="submit">Valider</button>
+                          <button type="reset">Annuler</button>
+                    </div> 
+                </div>
+            </form>    
+        </div>
+    </footer>
+</body>
+</html>

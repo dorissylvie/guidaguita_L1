@@ -1,0 +1,73 @@
+@import url("nav.css");
+@import url("footer.css");
+::-webkit-scrollbar {
+    width: 12px;
+}
+ 
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 6px rgba(0,0,0,0.3); 
+    border-radius: 10px;
+}
+ 
+::-webkit-scrollbar-thumb {
+    color: black;
+    border-radius: 10px;
+    box-shadow: inset 0 0 6px rgba(0,0,0,0.5); 
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background: url("..//img/fond0.jpg") no-repeat center fixed;
+    background-size: cover;
+    background-clip: border-box;
+    overflow-x: hidden;
+
+}
+.intro {
+   
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+    margin-left: 60%;
+    border-style: solid;
+
+}
+.image{
+    display: flex;
+    flex-direction: column;    
+    text-align: center;
+    align-items: center;
+}
+.image .img{
+    position: relative;
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 200px;
+    overflow: hidden;
+    transition: 0.5s;
+    margin: 15px;
+}
+.image .img img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    transition: 0.5s;
+}
+.image .img p{
+    opacity: 0;
+    color: white;
+    transition: 0.8s;
+}
+.image .img:hover p{
+    opacity: 1;
+}
+.image .img:hover img{
+    filter: blur(1px);
+    transform: scale(1.1);
+}

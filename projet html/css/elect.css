@@ -1,0 +1,20 @@
+@import url("nav.css");
+
+.hiddendiv{
+    height:200px;
+    transform: translateX(-110%);
+    background-color:black;
+    color: white;
+    border: solid;
+    border-color: red;
+    transition: 0.5s;
+}
+input[type="checkbox"]{
+    display: none;
+}
+#check:checked ~ .hiddendiv{
+    transform: translateX(0);
+}
+.form{
+    display: none;
+}

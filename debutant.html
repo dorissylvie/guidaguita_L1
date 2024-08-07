@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/deb.css">
+    <title>debutant</title>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <img src="img/logo.png">
+            <h1>GuitaGuide</h1></div>
+        <nav>
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a><label for="inscr">Inscription</label></a></li>
+                <li><a><label for="conn">Connexion</label></a></li>
+                <li><a href="#footer">A propos</a></li>
+                <li><a href="#footer">Contacts</a></li>
+            </ul>   
+        </nav>
+    </header>
+    <label id="menu" for="som">
+        <img  id="fleche" src="img/fleche-sommaire.png" alt="" width="40px" height="40px">
+        <div id="fond-fleche"></div>
+    </label>
+    <input type="checkbox" id="som">
+    <div class="sommaire">
+        <label class="close" for="som">&#10006;</label>
+        <li class="menu">
+           <img src="img/fleche.png" width="10%" height="10%">
+           <a href="#fondamentaux"> Les fondamentaux </a>
+        </li>
+        <li  class="menu">
+            <img src="img/fleche.png" width="10%" height="10%">
+            <a href="#diagramme">Lecture des diagrammes d'accords et des grilles d'accords</a>
+        </li>
+        <li class="menu" >
+            <img src="img/fleche.png" width="10%" height="10%">
+           <a href="#accords">Les principaux accords</a>
+        </li>
+        <li class="menu">
+            <img src="img/fleche.png" width="10%" height="10%">
+            <a href="#arpege">Les arpèges</a>
+        </li>
+        <li class="menu">
+            <img src="img/fleche.png" width="10%" height="10%">
+            <a href="#rythme">Le rythme</a>
+        </li>
+        <li class="menu">
+            <img src="img/fleche.png" width="10%" height="10%">
+            <a href="#application">Quelques chansons à appliquer</a>
+        </li>
+    </div>
+    <div id="entete">
+
+        <img src="img/fond0.jpg" alt="" id="img-entete">
+        <div id="pseudo-fond"></div>
+        <div id="para">
+            <p id="gtitre">le niveau debutant </p>
+            <p></p>
+        </div>
+    </div>
+    <div class="lecon">
+            <h2 id="fondamentaux" > Les fondamentaux</h2>
+                <p>La guitare est un instrument à cordes pincées. Les cordes sont disposées parallèlement à la table
+                    d'harmonie et au manche, généralement coupé de frettes, sur lesquelles on appuie les cordes, d'une
+                    main, pour produire des notes différentes. L'autre main pince les cordes, soit avec les ongles et le bout
+                    des doigts, soit avec un plectre (ou médiator). La guitare a le plus souvent six cordes.
+                </p>
+                <h3>historique</h3>
+                <p> Les origines de la guitare remontent à 3762 avant JC.C'est l'icongraphie qu'il faut chercher pour trouver la première trace de l'
+                    ancêtre de la guitare. Un détail d'un bas-relief tiré de la tombe du roi de Thèbes represente un homme agenouillé tenant dans ces
+                    mains un instrument à cordes et à manche. <br>
+                    <strong>noms:</strong> <br>
+                    <i>kithara</i>par les Egyptiens <br>
+                    <i>chetarah</i>par les Chaldéens <br>
+                    <i>quitara</i>par les arabes <br>
+                    Il semble bien que le mot tire son origine du vieux persan <i>ki-tar(ki</i>signifiant "trois",et <i>tar</i> "cordes").Selon cette hypothèse instrument à 
+                    porter ce nom était pourvu de trois cordes. <br>
+                    Les origines de la guitare remontent à 3762 avant JC.
+                    La forme actuelle de la guitare dite "classique" est apparue en Espagne au ⅪⅩ ème siècle chez le luthier Antonio de Torres. <br>
+                    Avant que la forme actuelle apparaisse, l'instrument a subi différentes évolutions en passant par les guitares latines et mauresques.Voici quelques photos de guitares et leurs évolutions.
+                </p>
+                <div class="para">
+                    <div id="img_Pguitare">
+                            <img src="img/peinture_renaissance.png" alt="" >
+                            <div class="title">"the Guitare Player de Johannes Vermeer"</div>
+                    </div>
+                    <div id="Pguitare" >Peinture d'une guitare de la renaissance à quatre cordes doubles,accordées de la manière suivante:LA,Mi,Do,Sol.</div>
+                </div>
+                <div class="para">
+                    <div id="img_baroque">
+                            <img  src="img/guitare_baroque.png" alt="" >
+                            <div class="title">"Guitare Stradivarius (musée de la musique à Paris )"</div>
+                    </div>
+                    <div  id="baroque">La guitare baroque possède cinq cordes , et l'accordage est différent selon les régions. <br>
+                        Chez Girolamo Montesardo (Itale) la guitare est accordée:Mi,Si,Sol,Ré,La.Nous pouvons remarquer que l'accordage ressemble déjà à celui de la guitare moderne.
+                    </div>
+                </div>
+                <div class="para">
+                    <div id="img_romantique">
+                        <img src="img/guitare_romantique.png" alt="">
+                        <div class="title">Guitare Romantique (René Lacôte 1830)</div>
+                    </div>
+                    <div id="romantique">Avec la guitare romantique un nouveau pas a été franchi dans la lutherie de la guitare , la caisse de résonance a légèrement augmenté et les six cordes 
+                        caracteristiques de la guitare qctuelle sont finalement apparues avec le même accordage:Mi,Si,Sol,Ré,La et Mi.
+                    </div>
+                </div>
+                <h3>construction</h3>
+                <img src="img/presentation_guitare.png" alt="" style="width:60%;height:80vh;">
+
+                <div class="element">
+                    <div class="dev">
+                        <h4> CORPS </h4>
+                        <p>
+                        La forme du corps caractérise traditionnellement la guitare. Cette forme type
+                        se construit en plusieurs tailles. Les efforts sur la corde étant transmis au corps, leur tirant détermine
+                        la construction. Les luthiers ont aussi librement modifié la forme habituelle, pour obtenir des
+                        instruments d'un style distinctif, ou mieux adapté à un répertoire, comme le corps à pan coupé
+                        permettant un accès plus facile à la touche côté aigu.
+                        Le corps d'une guitare acoustique, encore appelée guitare sèche, est doté d'une caisse de résonance
+                        en bois verni le plus souvent. Il se compose de trois parties principales : la table d'harmonie, les
+                        éclisses et le fond.
+                        C'est une partie fondamentale en ce qui concerne l’émission des sons et dont dépend en grande partie
+                        la qualité de la guitare acoustique.
+                        ù Pour la guitare électrique au corps le plus souvent plein, la position
+                        et la nature des micros et l’amplification jouent un rôle déterminant.
+                    </p>
+                    </div>
+                    <div class="explication">
+                         <h4>Table d'harmonie</h4>
+                        <p>La table d'harmonie est une fine pièce de bois (épicéa, cèdre rouge…) en une ou deux parties, mise en
+                            vibration par les cordes par l'intermédiaire du chevalet, petite pièce de bois à laquelle sont fixées les
+                            cordes. Elles y passent sur un sillet lisse (ou légèrement encoché pour « placer » les cordes),
+                            contrairement au sillet de tête rainuré. La vibration produite par la table est amplifiée par la caisse de
+                            résonance dans son ensemble.</p>
+                    </div>
+                    <div class="explication">
+                            <h4>Eclisse</h4>
+                            <p>Il s'agit de deux fines pièces de bois formant la tranche de la caisse. Parmi les bois utilisés, on trouve
+                                entre autres le palissandre et l'acajou. La forme ondulée des éclisses est obtenue à chaud en
+                                appliquant le bois sur un cylindre chauffé pour l'amener à la courbure souhaitée.</p>
+                    </div>
+                    <div class="explication">
+                            <h4>fond</h4>
+                            <p>Comme la table, il est obtenu au moyen de deux moitiés symétriques en palissandre ou en acajou ou
+                                d'autres bois, souvent reliées au centre par un filet de marqueterie. Le bois utilisé influe sur les
+                                sonorités produites, en particulier en fonction de sa dureté et de son élasticité.
+                                </p>
+                    </div>
+                </div>
+
+                <div class="element">
+                    <div class="dev">
+                        <h4>MANCHE</h4>
+                        <p>
+                            Le manche est une pièce essentielle, puisqu’il sert au guitariste à déterminer quelles notes il va jouer,
+                            et de quelle manière (et parfois à les jouer directement, grâce à des techniques comme le legato). Le
+                            profil du manche (largeur, épaisseur, courbure) et sa finition sont des éléments critiques pour le confort
+                            de jeu du guitariste.
+                            Le manche a aussi un rôle essentiel dans la sonorité de l'instrument, par l'intermédiaire du bois utilisé
+                            (fréquemment l'acajou ou l'érable), et le mode de liaison au corps.
+
+                        </p>
+                    </div>
+                    <div class="explication">
+                        <h4>diapason</h4>
+                        <p>La longueur du manche détermine son diapason (la longueur vibrante de la corde), et ainsi la tessiture
+                            de l'instrument. En fonction de la taille de la personne jouant de la guitare (enfant ou adulte), la taille
+                            peut varier. La plupart des guitares standard ont un diapason proche de 630 mm (entre 24,5" et
+                            25,5")</p>
+                    </div>
+                    <div class="explication">
+                        <h4>touche</h4>
+                        <p>La touche, fine planche de bois dur – souvent en ébène, en palissandre ou en érable – fixée sur le
+                            manche, ou pouvant être partie intégrante de celui-ci dans le cas d’un manche en érable sans touche
+                            rapportée (procédé utilisé notamment par Fender) est la partie sur laquelle le guitariste pose les doigts
+                            de sa « main gauche » pour modifier la hauteur des sons produits par les cordes.
+                            
+                        </p>
+                    </div>
+                    <div class="explication">
+                        <h4>tête</h4>
+                        <p>Située à l’extrémité du manche, on y attache les cordes . Leur tension peut être modifiée pour les accorder
+                             à l’aide desmécaniques, un système de vis sans fin actionnées  par des clefs, qui entraînent de 
+                             petits rouleaux sur lesquels s’enroulent les cordes. Celles-ci passent ensuite par le sillet
+                             de tête, petite barre généralementen os, en différentes matières plastiques, ou en laiton, dans laquelle des encoches guident
+                            chaque corde vers le manche au sortir de la tête.</p>
+                    </div>
+                </div>
+
+                <div class="element">
+                    <div class="dev">
+                        <h4>CORDES</h4>
+                        <p>Le cordage (l'ensemble des cordes) est la partie de la guitare qui détermine les notes : mises en
+                            mouvement par le musicien par frottement, par pincement ou par percussion, les cordes vibrent et la
+                            guitare produit une onde sonore, d'autant plus aiguë que la corde est fine et tendue, et que la longueur
+                            vibrante de la corde est courte.
+                            Par convention, la corde la plus grosse, à son grave, appelée « bourdon », se trouve en haut du manche
+                            et la plus fine, de son aigu, appelée « chanterelle », en bas, dans une configuration classique de droitier.
+                            Cette convention se répercute aussi sur l’appellation des mains : en général, la « main droite » gratte les
+                            cordes au-dessus de la caisse, la « main gauche » est celle qui plaque les accords et les notes sur le
+                            manche, quelles que soient effectivement les mains qui réalisent ces actions.
+                            </p>
+                    </div>
+                    <div class="explication">
+                        <h4>tirant</h4>
+                       <P>
+                        On classe les cordes par leur « tirant », ou « coefficient de souplesse ». En général, plus une corde a un
+                        tirant faible, plus elle est souple, mais plus le son produit est faible
+                        Le tirant prévu pour les cordes détermine la construction de la guitare. Le changement des cordes
+                        d’une guitare pour un jeu d'un tirant différent doit être suivi d’un réglage afin de ne pas déformer, voire
+                        casser l’instrument, la tension sur le manche étant d'autant plus forte que le tirant est fort.
+
+                    </P>
+                    </div>
+                    <div class="explication">
+                        <h4>cordes filées</h4>
+                        <p>Les trois ou quatre cordes les plus graves de la guitare sont filées, c'est-à-dire qu'elles sont constituées
+                            d'une âme, souple et légère, en soie  ou en métal, entourée d'une spire de
+                            métal. L'âme détermine le tirant de la corde, le filage sa masse linéaire. Les cordes filées sont ainsi
+                            lourdes sans être rigides, d'où une note grave avec une tension et une longueur
+                            comparable aux autres.
+                        </p>
+                    </div>
+                    <div class="explication">
+                        <h4>materiaux</h4>
+                        <p>Il existe plusieurs types de cordes : en boyau (instruments anciens), en nylon, en nickel, en bronze, en
+                            cuivre et parfois couvertes en or ou en silicone afin de limiter l’oxydation due à la sueur
+                            Les cordes possèdent des caractéristiques de souplesse et de résonance différentes selon la matière
+                            utilisée. Le choix des cordes est fondamental pour la qualité du son comme pour le plaisir du jeu :
+                        </p>
+                    </div>
+                </div>
+                
+
+            <h2 id="diagrammme">Les diagrammes d'accords et des grilles d'accords</h2>
+                <p>Pour savoir jouer des accords, en apprendre de nouveaux et se débrouiller seul, il est
+                indispensable de savoir lire un diagramme d'accord</p>
+                    <h3>Définition du diagramme d’accord</h3>
+                        <p>Un diagramme d’accord est une représentation verticale du manche de la guitare.
+                            Il permet de représenter simplement la position d’un accord et le doigté nécessaire pour le
+                            réaliser.<br>
+                            Tous les accords peuvent être représentés grâce à la structure du diagramme d’accord.
+                            Pour faire un parallèle, la tablature offre une représentation simplifiée de la notation musicale
+                            et le diagramme d’accord permet de représenter la position d’un accord donné.
+                            </p>
+                    
+                    <h3>La construction d’un diagramme d’accord</h3>
+                        Sur un diagramme d’accord il y a 3 informations essentielles à identifier :
+                        <div class="liste"> 
+                            <ul>
+                                <li>Les cordes qui sont jouées</li>
+                                <li>Les cases avec lesquelles tu doit appuyer </li>
+                                <li>les doigts avec lesquels appuyer sur les cases </li>
+                            </ul>
+                        </div>
+                        <p>La combinaison de ces 3 éléments permet de représenter n’importe quel accord.<br>
+                            Pour faire simple, un diagramme d’accord te donne l’information suivante :<br>
+                            Le diagramme d'accord te dit exactement quel doigt placer sur quelle corde et dans
+                            quelle case.<br>
+                            Dans le schéma ci-dessous, tu trouveras toutes les informations à connaître avec l'exemple de l'accord de La Mineur.</p>
+                        <img src="img/diagramme1.png" alt="diagramme1" class="image" style="width:70% ;">
+                        <p>Sur cette grille d’accord tu retrouves toutes les informations dont tu as besoin :<br>
+                        <div class="liste">
+                            <ul>
+                                <li> Les chiffres dans les ronds indiquent le doigt à utiliser pour jouer la corde.</li>
+                                <li>Les ronds de couleur indiquent dans quelle case doit être jouée la corde</li>
+                                <li>S’il n’y a aucun rond sur une corde, il y a soit une croix, soit un rond au dessus du
+                                    diagramme :
+                                    <ul>
+                                        <li> Une croix : X indique que la corde ne doit pas être grattée ou jouée</li>
+                                        <li> Un rond : O indique que la corde est jouée à vide</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <p>Pour jouer une corde à vide, c’est simple, il suffit de gratter la corde sans poser de doigt (de ta
+                            main qui est sur le manche) dessus.<br>
+                            Pour jouer une croix, tu as 2 possibilités :<br>
+                        <div class="liste">
+                            <ul>
+                                <li>Soit ne pas gratter la corde</li>
+                                <li>Soit étouffer la corde (voir les techniques pour étouffer une corde à la fin de ce
+                                chapitre)</li>
+                            </ul>  
+                        </div>
+                    <h3>Les cordes de la guitare sur le diagramme d’accord</h3>
+                        <p>Les cordes de la guitare sont représentées par les lignes verticales du diagramme d’accord.</p>
+                        <img src="img/diagramme2.png" alt="diagramme2" class="image" >
+                    <h3>Les frettes et cases de la guitare sur le diagramme d’accord</h3>
+                        <p>Les frettes de la guitare sont représentées par les lignes horizontales sur le diagramme
+                        d’accord.
+                        Les frettes délimitent les cases sur lesquelles tu poses tes doigts.<br>
+                        La double ligne horizontale (parfois aussi représentée par une ligne horizontale épaisse)
+                        représente le sillet de la guitare sur le diagramme d’accord (le sillet correspond au haut du
+                        manche, c'est la petite barre en plastique qui sépare la tête du manche de la guitare).</p>
+                        <img src="img/diagramme3.png" alt="diagramme3" class="image">
+                    <h3>La numérotation des doigts en guitare</h3>
+                        <p>Pour faciliter la communication, chaque doigt de ta main gauche est associé à un numéro allant
+                        de 1 à 4.</p>
+                        <div class="liste">
+                            <ul>
+                                <li> Index : 1</li>
+                                <li> Majeur : 2</li>
+                                <li> Annulaire : 3</li>
+                                <li> Auriculaire : 4</li>
+                            </ul>
+                        </div>
+                        <p> Vue de face et de dos de la main avec le numéro de chaque doigt</p>
+                        <img src="img/diagramme4-a.png" alt=""class="image" >
+                        <img src="img/diagramme4-b.png" alt="" class="image"> 
+                        <p>Sur la main droite, les doigts sont représentés par des lettres :</p>
+                        <div class="liste">
+                            <ul>
+                                <li>Le pouce est noté P comme Pouce ou T comme Thumb (qui signifie Pouce en anglais). </li>
+                                <li>L’index : I</li>
+                                <li>Le majeur : M</li>
+                                <li>L’annulaire : A</li>
+                            </ul>
+                        </div>
+                        <p>
+                            On retrouvera souvent cette notation pour des morceaux joués en arpèges.
+                            Par convention, on appelle main gauche, la main qui appuie sur les cordes pour jouer les
+                            accords. Elle est opposée à la main droite qui gratte les cordes. Cette convention est la
+                            convention droitier.
+                            Pour les gauchers, c’est le contraire, la main droite appuie sur les cordes et la main gauche
+                            gratte les cordes.
+                            (Si tu es gaucher, tu trouveras à la fin de cette page, un lien pour télécharger les diagrammes
+                            d’accords pour gauchers)
+                        </p>
+                    <h3>Comment lire un diagramme d’accord ?</h3>
+                        <p> Comme nous l’avons vu, un diagramme d’accord est construit autour de 3 éléments et te dit exactement quel doigt placer sur quelle corde et dans quelle case.
+                            Pour un accord de Do majeur, on obtient le diagramme d’accord ci-dessous 
+                        </p>
+                        <img src="img/diagramme5.png" alt="" class="image"  style="width:25%">
+                        <p>Voici toutes les explications :</p>
+                        <div class="liste">
+                            <ul>
+                                <li> Le doigt 1 (Index) est sur la corde de Si dans la case 1 </li>
+                                <li> Le doigt 2 (Majeur) est sur la corde de Ré dans la case 2 </li>
+                                <li> Le doigt 3 (annulaire) est sur la corde de La dans la case 3</li>
+                                <li> Les cordes de Mi aigu et Sol sont jouées à vide </li>
+                                <li> La corde de Mi grave n’est pas jouée</li>
+                            </ul>
+                        </div>
+                        <p>Cette grille d'accord de Do majeur correspond au doigté réel suivant :</p>
+                        <img src="img/diagramme6.png" alt="" class="image">
+                    <h3>Exemple de diagramme d’accord pour un accord barré</h3>
+                        <p>Voici un exemple de diagramme d’accord pour l’accord
+                            barré de Fa majeur.
+                            Sur les accords barrés de ce type, le doigt numéro 1
+                            (l’index) barre toutes les cordes de la première case.
+                            Pour t'entraîner un peu plus, tu peux essayer de construire
+                            ou de jouer les 9 accords indispensables.</p>
+                        <img src="img/diagramme7.png" alt="" class="image" style="width:25%"> 
+            
+            <h2 id="accords">les principaux accords</h2> 
+                <p>Voici le chapitre spécial pour apprendre et savoir faire les accords de base à la guitare.
+                Il t'expliquera étape par étape comment jouer chaque accord à la guitare et tout ce que tu dois
+                savoir, en tant que débutant, pour bien savoir les jouer.</p>
+                        <h3>Apprendre la notation anglaise des accords</h3>
+                            <p>  Si tu as déjà cherché les accords d’une chanson sur internet, tu as dû remarquer que très
+                                souvent le nom des accords est donné en notation anglaise (sous la forme : A, B, C, D, E, F, ...)
+                                Cela vaut donc la peine d’apprendre dès le début le nom des accords en anglais et de savoir
+                                passer de la notation française à la notation anglaise.
+                                Voici le tableau de correspondance des accords en anglais et en français :</p>  
+                            <img src="img/tableau.png" alt="" class="image">
+                        <h3>Comment lire un accord sur une tablature de guitare ?</h3>
+                            Les tablatures sont une représentation alternative au solfège classique.
+                            Elles permettent de savoir quelle note jouer sans avoir à apprendre la lecture de note sur une
+                            partition de musique. En revanche, elles ne permettent pas de connaître la valeur des notes (la
+                            durée des notes: un demi temps, un temps, etc...), il faudra donc vous fier à votre oreille et votre
+                            sens du rythme.
+                            À la guitare, une tablature représente les 6 cordes de la guitare et indique avec un nombre
+                            quelle case doit être jouée.
+                            Le principal désavantage des tablatures par rapport aux diagrammes d’accords / grilles
+                            d'accords est qu’elles n’indiquent pas avec quel doigt appuyer sur les cordes.
+                            Malgré cet inconvénient, il est utile de savoir reconnaître les accords sur une tablature de
+                            guitare car, sur internet, quasiment toutes les chansons sont disponibles en tablature.
+                            <img src="img/tablatureDoMAJEUR.png" alt="" class="image">
+                            <p>  À partir de cette tablature d’accord, on peut voir qu'il faut jouer :</p>
+                            <div class="liste">
+                                <ul>
+                                    <li>La corde de Mi aigu à vide</li>
+                                    <li>La corde de Si dans la case 1</li>
+                                    <li>La corde de Sol à vide</li>
+                                    <li>La corde de Ré dans la case 2</li>
+                                    <li>La corde de La dans la case 3</li>
+                                    <li>Le corde de Mi grave n’est pas jouée </li>
+                                    <li>Toutes les cordes jouées sont jouées en même temps </li>
+                                </ul>
+                            </div>
+                        <p> Sur la tablature d’un accord, plusieurs nombres sont indiqués les uns au-dessus des autres (sur
+                            une même verticale). Cela signifie que toutes les cordes qu’il faut jouer doivent être jouées en
+                            même temps.
+                            C’est une bonne façon de reconnaître les accords par rapport aux notes jouées seules.
+                            Lorsqu’une corde n’est pas jouée, il n’y a aucun numéro sur la corde. Si vous apercevez une
+                            croix sur la tablature cela signifie qu'il faudra "étouffer" ces notes.
+
+                            </p>
+                        <h3> Les 9 accords faciles pour débuter</h3>
+                        <p> Nous allons voir maintenant les 9 accords guitare que vous devez savoir pour bien débuter la
+                            guitare.
+                            Ces 9 accords te permettront de jouer quasiment toutes les chansons
+                            on peut répartir chaque accord de guitare en 2 familles:
+                            <div class="liste">
+                                <ul>
+                                    <li> <strong> Les accords mineurs</strong>, qui sont considérés comme plus sombres, tristes et mélancoliques</li>
+                                    <li><strong> Les accords majeurs</strong>, qui sont considérés comme des accords enjoués et joyeu</li>
+                                    
+                                </ul>
+                            </div>
+                            Commençons par les accords mineurs car ils ont souvent des formes plus faciles à jouer quand
+                            on débute.
+                                <h4> Les accords mineurs de base </h4>
+                                    <p> Les accords mineurs sont moins utilisés que les accords majeurs, cependant, ils sont parfois plus faciles à faire.
+                                    C’est pour cela que nous commençons par </p>
+                                    <p><strong><u>L'accord de La mineur </u> </strong></p> 
+                                    <img src="img/accords-La mineur.png" alt="" style=" width:50%;">
+                                    <p><strong><u>L'accord de Ré mineur </u> </strong></p>
+                                    <img src="img/accords-Ré mineur.png" alt="" style=" width:50%;">
+                                    <p><strong><u>L'accord de Mi mineur </u> </strong></p>
+                                    <img src="img/accord-Mi mineur.png" alt=""  style=" width:50%;">
+                                <h4>Les accords majeurs de base</h4>
+                                    <p>Par simplification, pour les accords majeurs, on ne dit pas le « majeur ».
+                                        Ainsi, si tu entends : « joue un accord de La », il faut comprendre « joue un accord de La majeur ».
+                                        C’est une omission très fréquente.
+                                        Tu verras ci-dessous que pour certains accords, il y a plusieurs doigtés ou variations
+                                        d’accords.
+                                        il existe une multitude de façons de jouer un accord
+                                        sur le manche de la guitare.
+                                        Voici les façons les plus courantes et les plus adaptées quand on débute.
+                                        Essaye les différents doigtés pour trouver celui qui est le plus confortable pour toi </p>
+                                    <p><strong> <u> L'accord de Do Majeur</u></strong></p>
+                                    <img src="img/accord-Do majeur.png" alt=""class="image">
+                                    <p><strong> <u> L'accord de Do add2</u></strong></p>
+                                    <img src="img/accord-Do add2 majeur1.png" alt="" class="image">
+                                    <p><strong> <u> L'accord de Ré majeur</u></strong></p>
+                                    <img src="img/accord-Ré majeur.png" alt="" class="image">
+                                    <p><strong> <u> L'accord de Mi Majeur</u></strong></p>
+                                    <img src="img/accord-Mi majeur.png" alt="" class="image">
+                                    <p><strong> <u> L'accord de Sol Majeur</u></strong></p>
+                                    <img src="img/accord-Sol majeur.png" alt=""class="image">
+                                    <img src="img/accord- Sol majeur1.png" alt="" class="image">
+                                    <p><strong> <u> L'accord de La Majeur</u></strong></p>
+                                    <img src="img/accord-la majeur.png" alt="" style=" width:50%;">
+                                    <p><strong> <u> L'accord de Fa Majeur</u></strong> <br>
+                                        Voici la version de Fa majeur sans faire de barré (juste un mini-barré sur les 2 petites cordes)
+                                    </p>
+                                    <img src="img/accord-Fa majeur1.png" alt=""class="image">
+                                    <P>Et la version encore plus facile sans aucun barré. <br>Si tu veux apprendre à faire un Fa barrés et tout les accords barrés,je te recommande l'article sur les accords barrés. </P>
+                                    <img src="img/accord-Fa majeur2.png" alt="" class="image">
+                                <h4>Tableau des principaux accords de guitare</h4>
+                                <p>Tu trouveras ci-dessous un tableau récapitulatif des accords de guitare à connaître</p>
+                                <img src="img/tab-recaputilatif.png" alt=""class="image" >
+   
+            <h2 id="arpege">les arpèges</h2>
+                <p>L’arpège est une technique très classique en guitare. C’est pour cela qu’il faut la 
+                    démystifier dès le début : ce n’est pas si compliqué que ça ! 
+                    Le principe est simple : au lieu de jouer tout un accord en même temps, on joue 
+                    chaque note séparément, à la suite. <br> 
+                    Pour jouer en arpèges, on se sert toujours des 4 mêmes doigts (tous sauf 
+                    l’auriculaire) :
+                    <div class="liste">
+                        <ul>
+                            <li> Le pouce joue les notes basses (sur les 3 grosses cordes:Mi grave,La et Ré)</li> 
+                            <li>Les 3 autres doigts(l' Index,le Majeur ,l'Annulaire) jouent les autres notes de l’accord. Chacun est en charge 
+                                d’une petite corde. </li>
+                        </ul>
+                   </div> 
+                   <p>Chaque doigt autre que le pouce est affecté à une corde seulement. <br>
+                      <strong> Exemple:</strong>  Sol Majeur en arpèges  </p> 
+                    <img src="img/Sol-majeur_arpege.png" alt="" style=" width:20%;"> <br>
+                    <strong> L’arpège PI-MA-MI </strong><br>
+                    On pourrait jouer toutes les notes de l’arpège avec le même doigt, mais cela nous 
+                    empêcherait de jouer rapidement. C’est pourquoi il faut allouer un doigt à une corde c’est-à-dire qu’à chaque fois 
+                    qu’on va jouer cette corde, on va la jouer avec ce doigt. Comme pour la fluidité des accords, il faut essayer de faire le mouvement le plus petit possible. <br>
+                    Dans cette leçon, vous apprenez l’arpège PI MA MI. <br>
+                    <strong> PI MA Mi signifie : Pouce Index Majeur Annulaire Majeur Index </strong>
+                    C’est l’ordre des doigts que vous devez jouer pour faire cet arpège. Commencez très lentement. À ce stade, il n’y a aucun objectif de vitesse. 
+                    D’ailleurs la vitesse est votre ennemi. Elle viendra naturellement plus tard.  Ce que vous devez rechercher ici, c’est la détente, le relâchement et un geste bien 
+                    fait (même à la vitesse d’un escargot, ça n’est pas grave, c’est même préférable).</p>
+            <h2 id="rythme">le rythme</h2>
+            <h2 id="application">application</h2>
+    </div>    
+    <footer id="footer">
+        <div id="propos">
+            <p style="text-decoration: underline; font-weight: bold;">A propos:</p>
+            <p> L’objectif de GuitaGuide est d’encourager les personnes souhaitant apprendre la guitare à faire leurs premiers pas dans les meilleures conditions. <br>
+                Nous sommes convaincus que l’apprentissage de la guitare est optimal lorsqu’on allie pratique concrète avec une approche ludique et plaisante. <br>
+                Nos compétences de formateur sont mises en application pour réduire à l’essentiel la contrainte technique, afin de recentrer la découverte de l’instrument sur le plaisir et la liberté du jeu. <br>
+            </p>
+            <div class="logo">
+                    <img src="img/logo.png">
+                    <h1> GuitaGuide</h1>
+            </div>
+            <p class="citation"><i>"La musique mérite d'être la seconde langue obligatoire de toutes les écoles du monde" &nbsp;</i>Paul Carvel(Ecrivain)</p>
+            <p>© Copyright March 2022-April 2022 - GuitaGuide</p>
+        </div >
+
+        <div id="contacts">
+            <p style="text-decoration: underline; font-weight: bold;">Contacts:</p>
+            <p style="font-weight: bold;">Au plaisir de vous rencontrer !</p>
+            <p>Participez à nos cours de guitare en groupe ou en vidéo, ou si vous avez des questions contactez-nous à : <br>
+            <p><img src="img/insta-icon.png" id="icon">
+                <img src="img/fb-icon.png" id="icon"> 
+                <img src="img/twitter-icon.png" id="icon"> 
+                <img src="img/whatsApp-icon.png" id="icon"> 
+                <img src="img/e-mail-icon.png" id="icon">  </p> 
+            
+            <form id="form">
+                <p style="text-decoration: underline;"> Remplissez ce formulaire pour nous contacter: <br>
+                <div class="cont">
+                    <label for="name" >Nom: </label><br>
+                    <input type="text"  ><br><br>   
+                    <label for="email" > E-mail: </label><br>
+                    <input type="email"><br><br>
+                    <label for="name" >Message: </label><br>
+                    <textarea name="" id="cont" cols="20" ></textarea>
+                    <div class="boutons">
+                          <button type="submit">Valider</button>
+                          <button type="reset">Annuler</button>
+                    </div> 
+                </div>
+            </form>    
+        </div>
+    </footer>
+
+</html>

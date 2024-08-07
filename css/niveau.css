@@ -1,0 +1,255 @@
+@import url("nav.css");
+@import url("footer.css");
+::-webkit-scrollbar {
+    width: 12px;
+}
+ 
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 6px rgba(0,0,0,0.3); 
+    border-radius: 10px;
+}
+ 
+::-webkit-scrollbar-thumb {
+    color: black;
+    border-radius: 10px;
+    box-shadow: inset 0 0 6px rgba(0,0,0,0.5);
+}
+body{
+    background-image:url("..//img/fond0.jpg");
+    background-size: cover;
+    background-clip: border-box;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    overflow-x: hidden;
+ }
+.niveau{
+    position:relative;
+    align-items: center;
+    text-align: center;
+    padding-top: 6%;
+    margin-left: 60%;
+    display: flex;
+    flex-direction:column;
+    
+}
+.niveau ul li{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    border-style: ridge;
+    border-color: transparent;
+    margin:0px;
+    width: 550px;
+    height: 150px;
+    transition: 0.6s;
+ 
+}
+.niveau ul li a{
+    position: relative;
+    color:black;
+    text-decoration: none;
+    font-size:25px;
+    top:60px;
+   
+}
+.niveau ul li:hover{
+    transform: scale(1.05);
+    background-color: rgba(25, 135, 203, 0.747);
+   
+}
+.niveau ul li:hover a{
+    color:white;
+}
+.niveau ul li:hover::before{
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+
+
+
+.fond{
+    visibility: hidden;
+    opacity:0;
+    position:absolute;
+    background-color: rgba(0, 0, 0, 0.683);
+    width: 100vw;
+    height: 100vh;
+    top:0;
+    bottom:0;
+    left: 0;
+    right:0;
+    z-index: 10;
+    transform: translateX(-100%);
+    transition: all .5s ease-in-out;
+}
+.fond:target{
+    visibility:visible ;
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.intermediaire{
+   
+   text-align: center;
+   position: absolute;
+   width: 750px;
+   height: 700px;
+   top: 360px;
+   margin-left: 50%;
+   background: rgba(255, 255, 255, 0.8);
+   display: flex;
+   color: black;
+   border-radius: 18px;
+   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+   backdrop-filter: blur(3px);
+   border-style: none;
+   transform: translate(-50%,-50%);
+   
+   
+
+}
+.close{
+    position: absolute;
+    text-decoration: none;
+    font-size:12px;
+    font-weight: bolder;
+    right: 15px;
+    top:15px;
+    border: solid 2px black;
+    border-radius:100%;
+    padding: 0 3px;
+}
+.close:hover{
+    background-color: black;
+    color: white;
+    animation-name:rotation;
+    animation-duration: .5s;
+    animation-timing-function: ease-in;
+}
+@keyframes rotation{
+    0%{
+        transform: rotate(0);
+    }
+    25%{
+        transform:rotate(50deg);
+    }
+    50%{
+        transform: rotate(0);
+    }
+    75%{
+        transform: rotate(-50deg);
+    }
+    100%{
+        transform: rotate(0);
+    }
+}
+.choix{
+    top: 50px;
+    color: black;
+    font-family: 'Matura MT Script Capitals';
+    font-size: 30px;
+    text-decoration: none;
+    font-style: italic;
+}
+#type{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 150px;
+    left: 400px;
+    width: 300px;
+    height: 200px;
+}
+.type{
+    margin-bottom: 30px;
+    top: 15px;
+    transition: 0.8s;
+}
+.type :hover{
+    transition: all .5s ease-in;
+}
+img#imgs{
+    width:100%;
+    height: 200px;
+    opacity: 1;  
+}
+.sur{
+    position: inherit;
+    font-family:'Matura MT Script Capitals';
+    color: antiquewhite;
+    font-size: 28px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-shadow: 8px -5px 1px rgba(15, 15, 15, 0.774);
+    top: 15%;
+}
+.sous{
+    position: inherit;
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+    transition: 0.5s;
+    bottom:10% ;
+    left: 20%;
+}
+.sous:hover{
+    color: rgb(0, 123, 255);
+    cursor: pointer;
+    
+}
+#button1 {
+    position: absolute;
+    top:0;
+    width:100%;
+    height: 200px;
+    background-color:transparent;
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    cursor: default;
+    text-align: center;
+   
+}
+#button1:hover{
+    opacity: 1;
+}
+#button2 {
+    position: absolute;
+    top: 234px;;
+    width:100%;
+    height: 200px;
+    background-color:transparent;
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    cursor: default;
+}
+#button2:hover{
+    opacity: 1;
+}
+
+#titre{
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    width: 80%;
+    text-align: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+#text{
+    position: absolute;
+    top: 100px;
+    width: 50%;
+    left: 10px;
+}
+#text1{
+    position: inherit;
+    top: 80px;
+}
+#text2{
+    position: inherit;
+    top: 300px;
+}
